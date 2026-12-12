@@ -1,0 +1,7 @@
+# BienEstar Patraix
+
+> Centro de coworking en Patraix, Valencia, con espacios para psicólogos, terapeutas y otros profesionales de la salud.
+
+## Sitio web
+
+- [Página principal](https://merry-kangaroo-cdce1c.netlify.app/): Información general sobre el centro, sus espacios y servicios.
